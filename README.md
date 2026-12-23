@@ -95,6 +95,9 @@ A list of companies that have paid Developer Community Writer Programs.
 - [SaturnCloud](https://saturncloud.io/write-for-us/) - $300+ per article
   > Technical tutorials, guides, opinions and case studies on Python and data science.
 
+- [SearchApi](https://www.searchapi.io/ambassador-program) - Up to $400 per piece
+  > Tutorials, videos and research on web scraping, AI, data and search. You publish on your own blog, YouTube channel or newsletter, and the rate is agreed before you start.
+
 - [SigNoz](https://signoz.io/technical-writer-program/) - $150 per article
   > Product tutorials related to SigNoz, and technical content related to topics in our domain like opentelemetry, distributed tracing, application performance monitoring, etc.
 
